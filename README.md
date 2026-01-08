@@ -1,5 +1,5 @@
-# HAST-Net
-HAST-Net: Hierarchical Adaptive Spatio-Temporal Network for Joint Segmentation Amid Dynamic Instrument-Structure Interactions in Endoscopic Videos
+# SRTD-Net
+SRTD-Net: Decoupling Spatial Reliability from Temporal Dynamics for Endoscopic Video Segmentation under Instrument–Tissue Interactions
 
 
 
